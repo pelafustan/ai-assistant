@@ -1,0 +1,4 @@
+MAX_CHARS = 10000
+MAX_ITER = 20
+TIMEOUT = 30
+WORKING_DIR = "./calculator"
